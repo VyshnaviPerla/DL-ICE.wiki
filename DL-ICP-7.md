@@ -1,1 +1,19 @@
-na
+# Q1
+A Program to create new simple version game for CartPole without considering DQN Agent.
+
+# CODE:
+![](https://github.com/VyshnaviPerla/DL-ICE/blob/master/Deep%20Learning%20ICP7/Documentation/cartpole.PNG?raw=true)
+
+# OUTPUT:
+![](https://github.com/VyshnaviPerla/DL-ICE/blob/master/Deep%20Learning%20ICP7/Documentation/WhatsApp%20Image%202018-05-12%20at%201.39.19%20PM.jpeg?raw=true)
+
+# Q2
+Try the same code with another game like MountainCar-v0?
+
+# CODE:
+![](https://github.com/VyshnaviPerla/DL-ICE/blob/master/Deep%20Learning%20ICP7/Documentation/Mountain%20car.PNG?raw=true)
+
+# OUTPUT:
+![](https://github.com/VyshnaviPerla/DL-ICE/blob/master/Deep%20Learning%20ICP7/Documentation/WhatsApp%20Image%202018-05-12%20at%201.39.20%20PM.jpeg?raw=true)
+
+
